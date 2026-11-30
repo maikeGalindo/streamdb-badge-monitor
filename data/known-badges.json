@@ -482,7 +482,31 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runscape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-11-18T13:50:27.042Z"
+    },
+    "giving:1": {
+      "title": "Giving",
+      "event_title": "Together For Good 2026",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Giving\",\"description\":\"This badge was earned by donating $5 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":null,\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "first_seen": "2026-11-30T20:27:53.602Z"
+    },
+    "givinger:1": {
+      "title": "Giving-er",
+      "event_title": "Together For Good 2026",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Giving-er\",\"description\":\"This badge was earned by donating $50 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":null,\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "first_seen": "2026-11-30T20:27:53.602Z"
+    },
+    "givingest:1": {
+      "title": "Giving-est",
+      "event_title": "Together For Good 2026",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Giving-est\",\"description\":\"This badge was earned by donating $100 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":null,\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "first_seen": "2026-11-30T20:27:53.602Z"
     }
   },
-  "updatedAt": "2026-11-30T09:36:11.455Z"
+  "updatedAt": "2026-11-30T20:28:02.294Z"
 }
