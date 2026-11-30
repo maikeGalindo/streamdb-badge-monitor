@@ -469,20 +469,20 @@
     },
     "runescape-santa-hat:1": {
       "title": "RuneScape Santa Hat",
-      "event_title": "RuneScape & Old School RuneScape",
+      "event_title": "Old School RuneScape",
       "image": "https://static-cdn.jtvnw.net/badges/v1/2bee9264-647c-4bdc-921f-cb5e651b1c64/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"RuneScape Santa Hat\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category during December 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/2bee9264-647c-4bdc-921f-cb5e651b1c64/3\",\"event_title\":\"RuneScape & Old School RuneScape\",\"event_id\":\"6afda4f8e4211bc262d5e524\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"RuneScape Santa Hat\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category during December 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/2bee9264-647c-4bdc-921f-cb5e651b1c64/3\",\"event_title\":\"Old School RuneScape\",\"event_id\":\"6afda4f8e4211bc262d5e524\",\"start\":\"2026-12-01 00:00\",\"end\":\"2026-12-27 23:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-11-18T13:50:27.042Z"
     },
     "runescape-quest-icon:1": {
       "title": "RuneScape Quest Icon",
-      "event_title": "RuneScape & Old School RuneScape",
+      "event_title": "Runscape",
       "image": "https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"RuneScape & Old School RuneScape\",\"event_id\":\"6afda4f8e4211bc262d5e524\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runscape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-11-18T13:50:27.042Z"
     }
   },
-  "updatedAt": "2026-11-30T00:52:33.654Z"
+  "updatedAt": "2026-11-30T09:36:11.455Z"
 }
