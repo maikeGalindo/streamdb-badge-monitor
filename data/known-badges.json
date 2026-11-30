@@ -506,7 +506,15 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Giving-est\",\"description\":\"This badge was earned by donating $100 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":null,\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-11-30T20:27:53.602Z"
+    },
+    "fallout-76-world-pets:1": {
+      "title": "Fallout 76: World Pets",
+      "event_title": "Fallout 76",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/966e7cee-132a-408b-be36-6f3a28098177/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Fallout 76: World Pets\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/966e7cee-132a-408b-be36-6f3a28098177/3\",\"event_title\":\"Fallout 76\",\"event_id\":\"6b0dfe1d8d4ec5131c91b26b\",\"start\":\"2026-12-01 17:00\",\"end\":\"2026-12-28 16:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-11-30T22:55:16.246Z"
     }
   },
-  "updatedAt": "2026-11-30T20:36:59.359Z"
+  "updatedAt": "2026-11-30T22:55:21.266Z"
 }
