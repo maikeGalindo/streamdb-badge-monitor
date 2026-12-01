@@ -480,7 +480,7 @@
       "event_title": "Runescape",
       "image": "https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runescape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runescape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"2026-12-02 11:00\",\"end\":\"2026-12-17 23:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-11-18T13:50:27.042Z"
     },
     "giving:1": {
@@ -527,16 +527,16 @@
       "title": "Two Point Dino",
       "event_title": "Two Point Museum",
       "image": "https://static-cdn.jtvnw.net/badges/v1/b950d645-267a-4517-9be6-f2249a4bd0f9/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Two Point Dino\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/b950d645-267a-4517-9be6-f2249a4bd0f9/3\",\"event_title\":\"Two Point Museum\",\"event_id\":\"6b0ea0453605f4613a45606a\",\"start\":\"2026-12-01 15:00\",\"end\":\"2026-12-29 14:58\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Two Point Dino\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/b950d645-267a-4517-9be6-f2249a4bd0f9/3\",\"event_title\":\"Two Point Museum\",\"event_id\":\"6b0ea0453605f4613a45606a\",\"start\":\"2026-12-01 15:00\",\"end\":\"2026-12-29 14:58\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T11:11:54.372Z"
     },
     "two-point-pet-rock:1": {
       "title": "Two Point Pet Rock",
       "event_title": "Two Point Museum",
       "image": "https://static-cdn.jtvnw.net/badges/v1/dde17460-284c-43f8-b694-1766dfe3e1bb/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Two Point Pet Rock\",\"description\":\"This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/dde17460-284c-43f8-b694-1766dfe3e1bb/3\",\"event_title\":\"Two Point Museum\",\"event_id\":\"6b0ea0453605f4613a45606a\",\"start\":\"2026-12-01 15:00\",\"end\":\"2026-12-29 14:58\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Two Point Pet Rock\",\"description\":\"This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/dde17460-284c-43f8-b694-1766dfe3e1bb/3\",\"event_title\":\"Two Point Museum\",\"event_id\":\"6b0ea0453605f4613a45606a\",\"start\":\"2026-12-01 15:00\",\"end\":\"2026-12-29 14:58\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T11:11:54.372Z"
     },
     "witcher-holidays-ciri:1": {
@@ -562,7 +562,31 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Dragonwilds Prayer Icon\",\"description\":\"This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3\",\"event_title\":\"RuneScape: Dragonwilds\",\"event_id\":\"6b0eb0e73605f4613a483d06\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T11:36:52.101Z"
+    },
+    "rustmas-2026:1": {
+      "title": "Rustmas 2026",
+      "event_title": "RUST",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Rustmas 2026\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3\",\"event_title\":\"RUST\",\"event_id\":\"6b0eb9de3605f4613a4a0da6\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-01T15:20:48.839Z"
+    },
+    "festive-gift:1": {
+      "title": "Festive Gift",
+      "event_title": "Sea of Thieves",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Festive Gift\",\"description\":\"This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3\",\"event_title\":\"Sea of Thieves\",\"event_id\":\"6b0ec1d03605f4613a4b6b43\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-01T15:20:48.839Z"
+    },
+    "festive-skull:1": {
+      "title": "Festive Skull",
+      "event_title": "Sea of Thieves",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Festive Skull\",\"description\":\"This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3\",\"event_title\":\"Sea of Thieves\",\"event_id\":\"6b0ec1d03605f4613a4b6b43\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-01T15:20:48.839Z"
     }
   },
-  "updatedAt": "2026-12-01T11:37:00.482Z"
+  "updatedAt": "2026-12-01T15:21:01.315Z"
 }
