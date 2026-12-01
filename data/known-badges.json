@@ -487,24 +487,24 @@
       "title": "Giving",
       "event_title": "Together For Good 2026",
       "image": "https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Giving\",\"description\":\"This badge was earned by donating $5 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":null,\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Giving\",\"description\":\"This badge was earned by donating $5 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"2026-12-01 17:00\",\"end\":\"2026-12-13\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-11-30T20:27:53.602Z"
     },
     "givinger:1": {
       "title": "Giving-er",
       "event_title": "Together For Good 2026",
       "image": "https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Giving-er\",\"description\":\"This badge was earned by donating $50 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":null,\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Giving-er\",\"description\":\"This badge was earned by donating $50 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"2026-12-01 17:00\",\"end\":\"2026-12-13\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-11-30T20:27:53.602Z"
     },
     "givingest:1": {
       "title": "Giving-est",
       "event_title": "Together For Good 2026",
       "image": "https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Giving-est\",\"description\":\"This badge was earned by donating $100 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":null,\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Giving-est\",\"description\":\"This badge was earned by donating $100 or more during Twitch Together for Good 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3\",\"event_title\":\"Together For Good 2026\",\"event_id\":\"6b0dcd068d4ec5131c869312\",\"start\":\"2026-12-01 17:00\",\"end\":\"2026-12-13\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-11-30T20:27:53.602Z"
     },
     "fallout-76-world-pets:1": {
@@ -610,7 +610,23 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Santa Clix\",\"description\":\"This badge was earned by gifting 3 subs in Clix's channel during Clixmas.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-12-01T17:34:57.985Z"
+    },
+    "apex-sigil:1": {
+      "title": "Apex Sigil",
+      "event_title": "Apex Legends",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Apex Sigil\",\"description\":\"This badge was earned by watching a streamer in the Apex Legends category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-01T18:54:02.027Z"
+    },
+    "predator-icon:1": {
+      "title": "Predator Icon",
+      "event_title": "Apex Legends",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Predator Icon\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-01T18:54:02.027Z"
     }
   },
-  "updatedAt": "2026-12-01T17:35:06.517Z"
+  "updatedAt": "2026-12-01T18:54:13.731Z"
 }
