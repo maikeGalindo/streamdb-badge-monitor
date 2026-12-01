@@ -586,7 +586,15 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Festive Skull\",\"description\":\"This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3\",\"event_title\":\"Sea of Thieves\",\"event_id\":\"6b0ec1d03605f4613a4b6b43\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T15:20:48.839Z"
+    },
+    "extractionin:1": {
+      "title": "Extraction_in",
+      "event_title": "Escape From Tarkov",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Extraction_in\",\"description\":\"Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \\\"Extraction_in\\\" chat badge!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3\",\"event_title\":\"Escape From Tarkov\",\"event_id\":\"6b0ee70e3605f4613a525abc\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-01T15:38:58.143Z"
     }
   },
-  "updatedAt": "2026-12-01T15:21:01.315Z"
+  "updatedAt": "2026-12-01T15:39:02.226Z"
 }
