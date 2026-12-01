@@ -538,7 +538,31 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Two Point Pet Rock\",\"description\":\"This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/dde17460-284c-43f8-b694-1766dfe3e1bb/3\",\"event_title\":\"Two Point Museum\",\"event_id\":\"6b0ea0453605f4613a45606a\",\"start\":\"2026-12-01 15:00\",\"end\":\"2026-12-29 14:58\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T11:11:54.372Z"
+    },
+    "witcher-holidays-ciri:1": {
+      "title": "Witcher Holidays Ciri",
+      "event_title": "The Witcher 3: Wild Hunt – Remastered",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/6384f1b7-ba6d-4caf-8b00-330182524219/3",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Witcher Holidays Ciri\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt Remastered category\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/6384f1b7-ba6d-4caf-8b00-330182524219/3\",\"event_title\":\"The Witcher 3: Wild Hunt – Remastered\",\"event_id\":\"6b0eac7e3605f4613a4779df\",\"start\":\"2026-12-01 11:04\",\"end\":\"2026-12-14 10:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-01T11:36:52.101Z"
+    },
+    "witcher-holidays-geralt:1": {
+      "title": "Witcher Holidays Geralt",
+      "event_title": "The Witcher 3: Wild Hunt – Remastered",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/36680bf1-6216-4261-ae66-9b4d1d2a0d4d/3",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Witcher Holidays Geralt\",\"description\":\"This badge was earned by watching a streamer in The Witcher 3: Wild Hunt Remastered category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/36680bf1-6216-4261-ae66-9b4d1d2a0d4d/3\",\"event_title\":\"The Witcher 3: Wild Hunt – Remastered\",\"event_id\":\"6b0eac7e3605f4613a4779df\",\"start\":\"2026-12-01 11:04\",\"end\":\"2026-12-14 10:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-01T11:36:52.101Z"
+    },
+    "dragonwilds-prayer-icon:1": {
+      "title": "Dragonwilds Prayer Icon",
+      "event_title": "RuneScape: Dragonwilds",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Dragonwilds Prayer Icon\",\"description\":\"This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3\",\"event_title\":\"RuneScape: Dragonwilds\",\"event_id\":\"6b0eb0e73605f4613a483d06\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-01T11:36:52.101Z"
     }
   },
-  "updatedAt": "2026-12-01T11:12:02.474Z"
+  "updatedAt": "2026-12-01T11:37:00.482Z"
 }
