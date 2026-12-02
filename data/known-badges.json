@@ -599,16 +599,16 @@
       "title": "Clixmas",
       "event_title": "Clixmas",
       "image": "https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Clixmas\",\"description\":\"This badge was earned by watching Clix during Clixmas!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Clixmas\",\"description\":\"This badge was earned by watching Clix during Clixmas!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"2026-12-02 08:00\",\"end\":\"2026-12-13 23:29\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T17:34:57.985Z"
     },
     "santa-clix:1": {
       "title": "Santa Clix",
       "event_title": "Clixmas",
       "image": "https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Santa Clix\",\"description\":\"This badge was earned by gifting 3 subs in Clix's channel during Clixmas.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Santa Clix\",\"description\":\"This badge was earned by gifting 3 subs in Clix's channel during Clixmas.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"2026-12-02 08:00\",\"end\":\"2026-12-13 23:29\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-12-01T17:34:57.985Z"
     },
     "apex-sigil:1": {
@@ -736,9 +736,9 @@
       "event_title": "ACE COMBAT 8: WINGS OF THEVE.",
       "image": "https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"ACE COMBAT 8 Tasha\",\"description\":\"This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3\",\"event_title\":\"ACE COMBAT 8: WINGS OF THEVE.\",\"event_id\":\"6b0f706a8c8c520c5b90b9eb\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"ACE COMBAT 8 Tasha\",\"description\":\"This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3\",\"event_title\":\"ACE COMBAT 8: WINGS OF THEVE.\",\"event_id\":\"6b0f706a8c8c520c5b90b9eb\",\"start\":\"2026-12-03 08:00\",\"end\":\"2026-12-31 07:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-02T01:46:23.894Z"
     }
   },
-  "updatedAt": "2026-12-02T01:46:48.773Z"
+  "updatedAt": "2026-12-02T09:28:56.986Z"
 }
