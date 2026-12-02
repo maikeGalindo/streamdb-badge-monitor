@@ -479,8 +479,8 @@
       "title": "RuneScape Quest Icon",
       "event_title": "Runescape",
       "image": "https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runescape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"2026-12-02 11:00\",\"end\":\"2026-12-17 23:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runescape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"2026-12-02 11:00\",\"end\":\"2026-12-17 23:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-11-18T13:50:27.042Z"
     },
     "giving:1": {
@@ -738,7 +738,15 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"ACE COMBAT 8 Tasha\",\"description\":\"This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3\",\"event_title\":\"ACE COMBAT 8: WINGS OF THEVE.\",\"event_id\":\"6b0f706a8c8c520c5b90b9eb\",\"start\":\"2026-12-03 08:00\",\"end\":\"2026-12-31 07:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-02T01:46:23.894Z"
+    },
+    "jeff-pool:1": {
+      "title": "Jeff-Pool",
+      "event_title": "Marvel Rivals",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/116f319d-a955-464e-bf5f-583c355c0277/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Jeff-Pool\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/116f319d-a955-464e-bf5f-583c355c0277/3\",\"event_title\":\"Marvel Rivals\",\"event_id\":\"6b100810ac9eb139650630d2\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-02T15:09:51.439Z"
     }
   },
-  "updatedAt": "2026-12-02T09:28:56.986Z"
+  "updatedAt": "2026-12-02T15:09:59.060Z"
 }
