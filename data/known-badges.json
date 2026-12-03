@@ -746,7 +746,15 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Jeff-Pool\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/116f319d-a955-464e-bf5f-583c355c0277/3\",\"event_title\":\"Marvel Rivals\",\"event_id\":\"6b100810ac9eb139650630d2\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-02T15:09:51.439Z"
+    },
+    "fast53:1": {
+      "title": "Fast53",
+      "event_title": "Fast 53",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/4a6680d9-aa36-4b90-ae9a-55a696bc4499/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Fast53\",\"description\":\"This badge was earned by watching Ludwig's Fast53 event!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4a6680d9-aa36-4b90-ae9a-55a696bc4499/3\",\"event_title\":\"Fast 53\",\"event_id\":\"6b10b6dfac9eb139652f16b2\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-03T00:53:16.525Z"
     }
   },
-  "updatedAt": "2026-12-02T15:09:59.060Z"
+  "updatedAt": "2026-12-03T00:53:21.907Z"
 }
