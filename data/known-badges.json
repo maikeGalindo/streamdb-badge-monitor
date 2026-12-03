@@ -754,7 +754,23 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Fast53\",\"description\":\"This badge was earned by watching Ludwig's Fast53 event!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4a6680d9-aa36-4b90-ae9a-55a696bc4499/3\",\"event_title\":\"Fast 53\",\"event_id\":\"6b10b6dfac9eb139652f16b2\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-03T00:53:16.525Z"
+    },
+    "chijiko:1": {
+      "title": "Chijiko",
+      "event_title": "Chijiko",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/ec4cdf6c-b33a-4add-b3a5-3300793ea43f/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Chijiko\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/ec4cdf6c-b33a-4add-b3a5-3300793ea43f/3\",\"event_title\":\"Chijiko\",\"event_id\":\"6b10d613ac9eb13965364bd6\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-03T02:58:33.042Z"
+    },
+    "aion-2:1": {
+      "title": "Aion 2",
+      "event_title": "Aion 2 Season 2",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/e7e38c47-21b8-4d2f-ab02-43ca47fa43c8/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Aion 2\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e7e38c47-21b8-4d2f-ab02-43ca47fa43c8/3\",\"event_title\":\"Aion 2 Season 2\",\"event_id\":\"6b10d659ac9eb13965365809\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-03T02:58:33.043Z"
     }
   },
-  "updatedAt": "2026-12-03T00:53:21.907Z"
+  "updatedAt": "2026-12-03T02:58:40.402Z"
 }
