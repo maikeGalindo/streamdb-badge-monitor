@@ -656,7 +656,7 @@
       "event_title": "Elden Ring",
       "image": "https://static-cdn.jtvnw.net/badges/v1/b7fd4adc-12f3-4813-b65d-fb5c22f820a9/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"St Trina\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/b7fd4adc-12f3-4813-b65d-fb5c22f820a9/3\",\"event_title\":\"Elden Ring\",\"event_id\":\"6b0f67e38c8c520c5b8e28dc\",\"start\":\"2026-12-04\",\"end\":\"2026-12-31\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"St Trina\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/b7fd4adc-12f3-4813-b65d-fb5c22f820a9/3\",\"event_title\":\"Elden Ring\",\"event_id\":\"6b0f67e38c8c520c5b8e28dc\",\"start\":\"2026-12-04 08:00\",\"end\":\"2027-01-01 07:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "psyduck:1": {
@@ -735,8 +735,8 @@
       "title": "ACE COMBAT 8 Tasha",
       "event_title": "ACE COMBAT 8: WINGS OF THEVE.",
       "image": "https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"ACE COMBAT 8 Tasha\",\"description\":\"This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3\",\"event_title\":\"ACE COMBAT 8: WINGS OF THEVE.\",\"event_id\":\"6b0f706a8c8c520c5b90b9eb\",\"start\":\"2026-12-03 08:00\",\"end\":\"2026-12-31 07:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"ACE COMBAT 8 Tasha\",\"description\":\"This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3\",\"event_title\":\"ACE COMBAT 8: WINGS OF THEVE.\",\"event_id\":\"6b0f706a8c8c520c5b90b9eb\",\"start\":\"2026-12-03 08:00\",\"end\":\"2026-12-31 07:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-02T01:46:23.894Z"
     },
     "jeff-pool:1": {
@@ -744,7 +744,7 @@
       "event_title": "Marvel Rivals",
       "image": "https://static-cdn.jtvnw.net/badges/v1/116f319d-a955-464e-bf5f-583c355c0277/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Jeff-Pool\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/116f319d-a955-464e-bf5f-583c355c0277/3\",\"event_title\":\"Marvel Rivals\",\"event_id\":\"6b100810ac9eb139650630d2\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"Jeff-Pool\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/116f319d-a955-464e-bf5f-583c355c0277/3\",\"event_title\":\"Marvel Rivals\",\"event_id\":\"6b100810ac9eb139650630d2\",\"start\":\"2026-12-04 08:00\",\"end\":\"2026-12-19 07:58\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-02T15:09:51.439Z"
     },
     "fast53:1": {
@@ -768,9 +768,17 @@
       "event_title": "Aion 2 Season 2 Launch",
       "image": "https://static-cdn.jtvnw.net/badges/v1/e7e38c47-21b8-4d2f-ab02-43ca47fa43c8/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Aion 2\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e7e38c47-21b8-4d2f-ab02-43ca47fa43c8/3\",\"event_title\":\"Aion 2 Season 2 Launch\",\"event_id\":\"6b10d659ac9eb13965365809\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"Aion 2\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e7e38c47-21b8-4d2f-ab02-43ca47fa43c8/3\",\"event_title\":\"Aion 2 Season 2 Launch\",\"event_id\":\"6b10d659ac9eb13965365809\",\"start\":\"2026-12-04 08:00\",\"end\":\"2026-12-19 07:58\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-03T02:58:33.043Z"
+    },
+    "mega-man:1": {
+      "title": "Mega Man",
+      "event_title": "Capcom",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/a26e8324-4b69-47ae-9624-71c6e8d639ee/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Mega Man\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/a26e8324-4b69-47ae-9624-71c6e8d639ee/3\",\"event_title\":\"Capcom\",\"event_id\":\"6b112ab8ac9eb139654767a5\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-03T11:47:57.605Z"
     }
   },
-  "updatedAt": "2026-12-03T05:35:29.909Z"
+  "updatedAt": "2026-12-03T11:48:03.739Z"
 }
