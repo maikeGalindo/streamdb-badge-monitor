@@ -786,7 +786,39 @@
       "status": "upcoming",
       "fingerprint": "{\"title\":\"Merlies\",\"description\":\"This badge was earned by watching a streamer in The Merlies category for 30min\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/73fdb5b6-59dc-41ff-8557-8f09144415b2/3\",\"event_title\":\"The Merlies\",\"event_id\":\"6b11a28c2ae74ed645a07eab\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-04T07:46:35.702Z"
+    },
+    "brysko:1": {
+      "title": "Brysko",
+      "event_title": "Warframe Tau",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Brysko\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-04T20:50:28.726Z"
+    },
+    "xenoflora:1": {
+      "title": "Xenoflora",
+      "event_title": "Warframe Tau",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Xenoflora\",\"description\":\"This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-04T20:50:28.726Z"
+    },
+    "dnd-red-dragon:1": {
+      "title": "D&D Red Dragon",
+      "event_title": "Dungeons & Dragons",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"D&D Red Dragon\",\"description\":\"This badge was earned by watching 30 minutes on the /dnd channel during D&D Dungeon Masters: Heroes of Baldur's Gate!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3\",\"event_title\":\"Dungeons & Dragons\",\"event_id\":\"6b13238ae8e9402ec380a207\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-04T20:50:28.726Z"
+    },
+    "dnd-mimic:1": {
+      "title": "D&D Mimic",
+      "event_title": "Dungeons & Dragons",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"D&D Mimic\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur's Gate!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3\",\"event_title\":\"Dungeons & Dragons\",\"event_id\":\"6b13238ae8e9402ec380a207\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-04T20:50:28.726Z"
     }
   },
-  "updatedAt": "2026-12-04T16:43:38.036Z"
+  "updatedAt": "2026-12-04T20:50:40.112Z"
 }
