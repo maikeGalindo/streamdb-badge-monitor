@@ -560,7 +560,7 @@
       "event_title": "RuneScape: Dragonwilds",
       "image": "https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Dragonwilds Prayer Icon\",\"description\":\"This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3\",\"event_title\":\"RuneScape: Dragonwilds\",\"event_id\":\"6b0eb0e73605f4613a483d06\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"Dragonwilds Prayer Icon\",\"description\":\"This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3\",\"event_title\":\"RuneScape: Dragonwilds\",\"event_id\":\"6b0eb0e73605f4613a483d06\",\"start\":\"2026-12-08 12:00\",\"end\":\"2026-12-19 23:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T11:36:52.101Z"
     },
     "rustmas-2026:1": {
@@ -826,7 +826,23 @@
       "status": "active",
       "fingerprint": "{\"title\":\"2026 GTWS Finals - Skyline\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Gran Turismo 7 category during the 2026 Gran Turismo World Series Finals.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/efa59ca8-6a1e-4172-b86e-195c421d6707/3\",\"event_title\":\"Gran Turismo\",\"event_id\":\"6b1356998755238184651f80\",\"start\":\"2026-12-05 08:00\",\"end\":\"2026-12-19 07:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-05T04:44:47.913Z"
+    },
+    "arc-duck:1": {
+      "title": "ARC Duck",
+      "event_title": "Arc Raiders",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/b8bfa57c-71ca-42d8-bad9-67f43285fb93/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"ARC Duck\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/b8bfa57c-71ca-42d8-bad9-67f43285fb93/3\",\"event_title\":\"Arc Raiders\",\"event_id\":\"6b16cca078136ddcf9f57b0d\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-07T15:31:01.869Z"
+    },
+    "arc-logo:1": {
+      "title": "ARC Logo",
+      "event_title": "Arc Raiders",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"ARC Logo\",\"description\":\"This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e/3\",\"event_title\":\"Arc Raiders\",\"event_id\":\"6b16cca078136ddcf9f57b0d\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "first_seen": "2026-12-07T15:31:01.869Z"
     }
   },
-  "updatedAt": "2026-12-07T11:22:56.700Z"
+  "updatedAt": "2026-12-07T15:31:08.834Z"
 }
