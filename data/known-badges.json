@@ -615,16 +615,16 @@
       "title": "Apex Sigil",
       "event_title": "Apex Legends",
       "image": "https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Apex Sigil\",\"description\":\"This badge was earned by watching a streamer in the Apex Legends category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Apex Sigil\",\"description\":\"This badge was earned by watching a streamer in the Apex Legends category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T18:54:02.027Z"
     },
     "predator-icon:1": {
       "title": "Predator Icon",
       "event_title": "Apex Legends",
       "image": "https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Predator Icon\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Predator Icon\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T18:54:02.027Z"
     },
     "purple-recap:1": {
@@ -792,7 +792,7 @@
       "event_title": "Warframe Tau",
       "image": "https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Brysko\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"Brysko\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"2026-12-09 17:00\",\"end\":\"2026-12-23 16:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-04T20:50:28.726Z"
     },
     "xenoflora:1": {
@@ -800,7 +800,7 @@
       "event_title": "Warframe Tau",
       "image": "https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Xenoflora\",\"description\":\"This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"Xenoflora\",\"description\":\"This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"2026-12-09 17:00\",\"end\":\"2026-12-23 16:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-04T20:50:28.726Z"
     },
     "dnd-red-dragon:1": {
@@ -852,5 +852,5 @@
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-08T16:20:57.111Z"
+  "updatedAt": "2026-12-08T19:10:46.319Z"
 }
