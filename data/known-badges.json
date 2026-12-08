@@ -831,16 +831,16 @@
       "title": "ARC Duck",
       "event_title": "Arc Raiders",
       "image": "https://static-cdn.jtvnw.net/badges/v1/b8bfa57c-71ca-42d8-bad9-67f43285fb93/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"ARC Duck\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/b8bfa57c-71ca-42d8-bad9-67f43285fb93/3\",\"event_title\":\"Arc Raiders\",\"event_id\":\"6b16cca078136ddcf9f57b0d\",\"start\":\"2026-12-08 11:00\",\"end\":\"2027-01-05 10:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"ARC Duck\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/b8bfa57c-71ca-42d8-bad9-67f43285fb93/3\",\"event_title\":\"Arc Raiders\",\"event_id\":\"6b16cca078136ddcf9f57b0d\",\"start\":\"2026-12-08 11:00\",\"end\":\"2027-01-05 10:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-07T15:31:01.869Z"
     },
     "arc-logo:1": {
       "title": "ARC Logo",
       "event_title": "Arc Raiders",
       "image": "https://static-cdn.jtvnw.net/badges/v1/27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"ARC Logo\",\"description\":\"This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e/3\",\"event_title\":\"Arc Raiders\",\"event_id\":\"6b16cca078136ddcf9f57b0d\",\"start\":\"2026-12-08 11:00\",\"end\":\"2027-01-05 10:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"ARC Logo\",\"description\":\"This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e/3\",\"event_title\":\"Arc Raiders\",\"event_id\":\"6b16cca078136ddcf9f57b0d\",\"start\":\"2026-12-08 11:00\",\"end\":\"2027-01-05 10:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-07T15:31:01.869Z"
     },
     "the-cube:1": {
@@ -852,5 +852,5 @@
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-08T01:35:22.345Z"
+  "updatedAt": "2026-12-08T11:20:08.263Z"
 }
