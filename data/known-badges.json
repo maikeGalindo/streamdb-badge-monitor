@@ -568,7 +568,7 @@
       "event_title": "RUST",
       "image": "https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Rustmas 2026\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3\",\"event_title\":\"RUST\",\"event_id\":\"6b0eb9de3605f4613a4a0da6\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"Rustmas 2026\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3\",\"event_title\":\"RUST\",\"event_id\":\"6b0eb9de3605f4613a4a0da6\",\"start\":\"2026-12-09 19:00\",\"end\":\"2027-01-03 07:58\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T15:20:48.839Z"
     },
     "festive-gift:1": {
@@ -808,7 +808,7 @@
       "event_title": "Dungeons & Dragons",
       "image": "https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"D&D Red Dragon\",\"description\":\"This badge was earned by watching 30 minutes on the /dnd channel during D&D Dungeon Masters: Heroes of Baldur's Gate!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3\",\"event_title\":\"Dungeons & Dragons\",\"event_id\":\"6b13238ae8e9402ec380a207\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"D&D Red Dragon\",\"description\":\"This badge was earned by watching 30 minutes on the /dnd channel during D&D Dungeon Masters: Heroes of Baldur's Gate!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3\",\"event_title\":\"Dungeons & Dragons\",\"event_id\":\"6b13238ae8e9402ec380a207\",\"start\":\"2026-12-09 20:00\",\"end\":\"2026-12-31 07:58\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-04T20:50:28.726Z"
     },
     "dnd-mimic:1": {
@@ -816,7 +816,7 @@
       "event_title": "Dungeons & Dragons",
       "image": "https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"D&D Mimic\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur's Gate!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3\",\"event_title\":\"Dungeons & Dragons\",\"event_id\":\"6b13238ae8e9402ec380a207\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"D&D Mimic\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur's Gate!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3\",\"event_title\":\"Dungeons & Dragons\",\"event_id\":\"6b13238ae8e9402ec380a207\",\"start\":\"2026-12-09 20:00\",\"end\":\"2026-12-31 07:58\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-04T20:50:28.726Z"
     },
     "2026-gtws-finals---skyline:1": {
@@ -852,5 +852,5 @@
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-08T19:10:46.319Z"
+  "updatedAt": "2026-12-08T22:35:04.510Z"
 }
