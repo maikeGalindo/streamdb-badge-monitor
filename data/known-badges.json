@@ -791,16 +791,16 @@
       "title": "Brysko",
       "event_title": "Warframe Tau",
       "image": "https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Brysko\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"2026-12-09 17:00\",\"end\":\"2026-12-23 16:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Brysko\",\"description\":\"This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"2026-12-09 17:00\",\"end\":\"2026-12-23 16:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-04T20:50:28.726Z"
     },
     "xenoflora:1": {
       "title": "Xenoflora",
       "event_title": "Warframe Tau",
       "image": "https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Xenoflora\",\"description\":\"This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"2026-12-09 17:00\",\"end\":\"2026-12-23 16:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Xenoflora\",\"description\":\"This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3\",\"event_title\":\"Warframe Tau\",\"event_id\":\"6b132381e8e9402ec380a077\",\"start\":\"2026-12-09 17:00\",\"end\":\"2026-12-23 16:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-04T20:50:28.726Z"
     },
     "dnd-red-dragon:1": {
@@ -848,9 +848,9 @@
       "event_title": "The Game Awards",
       "image": "https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 01:00\",\"end\":\"2026-12-11 05:00\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-09T07:12:00.830Z"
+  "updatedAt": "2026-12-09T17:56:44.892Z"
 }
