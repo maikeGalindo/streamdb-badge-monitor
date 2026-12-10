@@ -663,72 +663,72 @@
       "title": "Psyduck",
       "event_title": "Psyduck & Golduck",
       "image": "https://static-cdn.jtvnw.net/badges/v1/062343f5-b042-4347-b4e0-c488050eeecd/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Psyduck\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/062343f5-b042-4347-b4e0-c488050eeecd/3\",\"event_title\":\"Psyduck & Golduck\",\"event_id\":\"6b0f68038c8c520c5b8e32ee\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Psyduck\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/062343f5-b042-4347-b4e0-c488050eeecd/3\",\"event_title\":\"Psyduck & Golduck\",\"event_id\":\"6b0f68038c8c520c5b8e32ee\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":true}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "golduck:1": {
       "title": "Golduck",
       "event_title": "Psyduck & Golduck",
       "image": "https://static-cdn.jtvnw.net/badges/v1/31e58b42-5431-4244-bc64-a0b0669576d3/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Golduck\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/31e58b42-5431-4244-bc64-a0b0669576d3/3\",\"event_title\":\"Psyduck & Golduck\",\"event_id\":\"6b0f68038c8c520c5b8e32ee\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Golduck\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/31e58b42-5431-4244-bc64-a0b0669576d3/3\",\"event_title\":\"Psyduck & Golduck\",\"event_id\":\"6b0f68038c8c520c5b8e32ee\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "piplup:1": {
       "title": "Piplup",
       "event_title": "Piplup & evolutions",
       "image": "https://static-cdn.jtvnw.net/badges/v1/6e915083-f23b-4cd3-ab99-516e47b7229a/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Piplup\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/6e915083-f23b-4cd3-ab99-516e47b7229a/3\",\"event_title\":\"Piplup & evolutions\",\"event_id\":\"6b0f68458c8c520c5b8e4b8f\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Piplup\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/6e915083-f23b-4cd3-ab99-516e47b7229a/3\",\"event_title\":\"Piplup & evolutions\",\"event_id\":\"6b0f68458c8c520c5b8e4b8f\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "prinplup:1": {
       "title": "Prinplup",
       "event_title": "Piplup & evolutions",
       "image": "https://static-cdn.jtvnw.net/badges/v1/0624b98c-a99c-41fa-8335-0d91e73ad104/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Prinplup\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/0624b98c-a99c-41fa-8335-0d91e73ad104/3\",\"event_title\":\"Piplup & evolutions\",\"event_id\":\"6b0f68458c8c520c5b8e4b8f\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Prinplup\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/0624b98c-a99c-41fa-8335-0d91e73ad104/3\",\"event_title\":\"Piplup & evolutions\",\"event_id\":\"6b0f68458c8c520c5b8e4b8f\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "empoleon:1": {
       "title": "Empoleon",
       "event_title": "Piplup & evolutions",
       "image": "https://static-cdn.jtvnw.net/badges/v1/fd111d6c-715a-4b52-8d83-28a438a7d3d1/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Empoleon\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/fd111d6c-715a-4b52-8d83-28a438a7d3d1/3\",\"event_title\":\"Piplup & evolutions\",\"event_id\":\"6b0f68458c8c520c5b8e4b8f\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Empoleon\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/fd111d6c-715a-4b52-8d83-28a438a7d3d1/3\",\"event_title\":\"Piplup & evolutions\",\"event_id\":\"6b0f68458c8c520c5b8e4b8f\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "munchlax:1": {
       "title": "Munchlax",
       "event_title": "Munchlax & Snorlax",
       "image": "https://static-cdn.jtvnw.net/badges/v1/4163706b-00b8-44ac-8421-e398a5f66f2a/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Munchlax\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4163706b-00b8-44ac-8421-e398a5f66f2a/3\",\"event_title\":\"Munchlax & Snorlax\",\"event_id\":\"6b0f685f8c8c520c5b8e5809\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Munchlax\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4163706b-00b8-44ac-8421-e398a5f66f2a/3\",\"event_title\":\"Munchlax & Snorlax\",\"event_id\":\"6b0f685f8c8c520c5b8e5809\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":true}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "snorlax:1": {
       "title": "Snorlax",
       "event_title": "Munchlax & Snorlax",
       "image": "https://static-cdn.jtvnw.net/badges/v1/482e3561-7121-4392-be67-c49d496ae670/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Snorlax\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/482e3561-7121-4392-be67-c49d496ae670/3\",\"event_title\":\"Munchlax & Snorlax\",\"event_id\":\"6b0f685f8c8c520c5b8e5809\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Snorlax\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/482e3561-7121-4392-be67-c49d496ae670/3\",\"event_title\":\"Munchlax & Snorlax\",\"event_id\":\"6b0f685f8c8c520c5b8e5809\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "slowpoke:1": {
       "title": "Slowpoke",
       "event_title": "Slowpoke & Slowbro",
       "image": "https://static-cdn.jtvnw.net/badges/v1/5290dd39-b20b-466f-8bbf-3c5bf5f9e362/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Slowpoke\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5290dd39-b20b-466f-8bbf-3c5bf5f9e362/3\",\"event_title\":\"Slowpoke & Slowbro\",\"event_id\":\"6b0f688e8c8c520c5b8e8f1c\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Slowpoke\",\"description\":\"This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5290dd39-b20b-466f-8bbf-3c5bf5f9e362/3\",\"event_title\":\"Slowpoke & Slowbro\",\"event_id\":\"6b0f688e8c8c520c5b8e8f1c\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":true}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "slowbro:1": {
       "title": "Slowbro",
       "event_title": "Slowpoke & Slowbro",
       "image": "https://static-cdn.jtvnw.net/badges/v1/8fbead8b-3535-47b3-a938-8e49eb738a12/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Slowbro\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8fbead8b-3535-47b3-a938-8e49eb738a12/3\",\"event_title\":\"Slowpoke & Slowbro\",\"event_id\":\"6b0f688e8c8c520c5b8e8f1c\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Slowbro\",\"description\":\"This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/8fbead8b-3535-47b3-a938-8e49eb738a12/3\",\"event_title\":\"Slowpoke & Slowbro\",\"event_id\":\"6b0f688e8c8c520c5b8e8f1c\",\"start\":\"2026-12-10 18:00\",\"end\":\"2027-03-02 08:00\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-02T01:46:23.893Z"
     },
     "ace-combat-8-tasha:1": {
@@ -852,5 +852,5 @@
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-10T10:50:19.060Z"
+  "updatedAt": "2026-12-10T19:29:32.775Z"
 }
