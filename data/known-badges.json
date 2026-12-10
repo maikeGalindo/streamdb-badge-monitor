@@ -576,7 +576,7 @@
       "event_title": "Sea of Thieves",
       "image": "https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Festive Gift\",\"description\":\"This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3\",\"event_title\":\"Sea of Thieves\",\"event_id\":\"6b0ec1d03605f4613a4b6b43\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"Festive Gift\",\"description\":\"This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3\",\"event_title\":\"Sea of Thieves\",\"event_id\":\"6b0ec1d03605f4613a4b6b43\",\"start\":\"2026-12-11 10:00\",\"end\":\"2026-12-30 09:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T15:20:48.839Z"
     },
     "festive-skull:1": {
@@ -584,7 +584,7 @@
       "event_title": "Sea of Thieves",
       "image": "https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Festive Skull\",\"description\":\"This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3\",\"event_title\":\"Sea of Thieves\",\"event_id\":\"6b0ec1d03605f4613a4b6b43\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "fingerprint": "{\"title\":\"Festive Skull\",\"description\":\"This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3\",\"event_title\":\"Sea of Thieves\",\"event_id\":\"6b0ec1d03605f4613a4b6b43\",\"start\":\"2026-12-11 10:00\",\"end\":\"2026-12-30 09:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T15:20:48.839Z"
     },
     "extractionin:1": {
@@ -848,9 +848,9 @@
       "event_title": "The Game Awards",
       "image": "https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 01:00\",\"end\":\"2026-12-11 05:00\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 00:30\",\"end\":\"2026-12-11 04:29\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-09T22:31:32.133Z"
+  "updatedAt": "2026-12-10T10:50:19.060Z"
 }
