@@ -341,11 +341,11 @@
       "title": "DOOM: The Dark Ages",
       "event_title": "DOOM: The Dark Ages",
       "image": "https://static-cdn.jtvnw.net/badges/v1/80e404b7-673b-4ca8-ab69-1779f9685eec/3",
-      "status": "active",
+      "status": "ended",
       "first_seen": "2026-11-06T20:46:26.471Z",
       "last_notified": "2026-11-06T20:46:26.471Z",
       "last_reason": "new_upcoming",
-      "fingerprint": "{\"title\":\"DOOM: The Dark Ages\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the DOOM: The Dark Ages category during the launch of Slaughter Mode!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/80e404b7-673b-4ca8-ab69-1779f9685eec/3\",\"event_title\":\"DOOM: The Dark Ages\",\"event_id\":\"6aee2b27377da3174bb816ef\",\"start\":\"2026-11-16 17:00\",\"end\":\"2026-12-11 16:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}"
+      "fingerprint": "{\"title\":\"DOOM: The Dark Ages\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the DOOM: The Dark Ages category during the launch of Slaughter Mode!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/80e404b7-673b-4ca8-ab69-1779f9685eec/3\",\"event_title\":\"DOOM: The Dark Ages\",\"event_id\":\"6aee2b27377da3174bb816ef\",\"start\":\"2026-11-16 17:00\",\"end\":\"2026-12-11 16:59\",\"status\":\"ended\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}"
     },
     "jordan-x-space-jam:1": {
       "title": "Jordan x Space Jam",
@@ -591,8 +591,8 @@
       "title": "Extraction_in",
       "event_title": "Escape From Tarkov",
       "image": "https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Extraction_in\",\"description\":\"Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \\\"Extraction_in\\\" chat badge!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3\",\"event_title\":\"Escape From Tarkov\",\"event_id\":\"6b0ee70e3605f4613a525abc\",\"start\":\"2026-12-11 15:00\",\"end\":\"2026-12-25 14:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Extraction_in\",\"description\":\"Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \\\"Extraction_in\\\" chat badge!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3\",\"event_title\":\"Escape From Tarkov\",\"event_id\":\"6b0ee70e3605f4613a525abc\",\"start\":\"2026-12-11 15:00\",\"end\":\"2026-12-25 14:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T15:38:58.143Z"
     },
     "clixmas:1": {
@@ -852,5 +852,5 @@
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-11T11:50:52.766Z"
+  "updatedAt": "2026-12-11T18:59:57.950Z"
 }
