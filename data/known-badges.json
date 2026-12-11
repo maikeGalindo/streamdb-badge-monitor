@@ -592,7 +592,7 @@
       "event_title": "Escape From Tarkov",
       "image": "https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3",
       "status": "upcoming",
-      "fingerprint": "{\"title\":\"Extraction_in\",\"description\":\"Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \\\"Extraction_in\\\" chat badge!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3\",\"event_title\":\"Escape From Tarkov\",\"event_id\":\"6b0ee70e3605f4613a525abc\",\"start\":\"\",\"end\":\"\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "fingerprint": "{\"title\":\"Extraction_in\",\"description\":\"Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \\\"Extraction_in\\\" chat badge!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3\",\"event_title\":\"Escape From Tarkov\",\"event_id\":\"6b0ee70e3605f4613a525abc\",\"start\":\"2026-12-11 15:00\",\"end\":\"2026-12-25 14:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T15:38:58.143Z"
     },
     "clixmas:1": {
@@ -847,10 +847,10 @@
       "title": "The CUBE",
       "event_title": "The Game Awards",
       "image": "https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 00:30\",\"end\":\"2026-12-11 04:29\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 00:30\",\"end\":\"2026-12-11 04:29\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-10T19:29:32.775Z"
+  "updatedAt": "2026-12-11T00:37:03.244Z"
 }
