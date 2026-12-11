@@ -847,10 +847,10 @@
       "title": "The CUBE",
       "event_title": "The Game Awards",
       "image": "https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 00:30\",\"end\":\"2026-12-11 04:29\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 00:30\",\"end\":\"2026-12-11 04:29\",\"status\":\"ended\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-11T04:15:26.268Z"
+  "updatedAt": "2026-12-11T06:36:32.016Z"
 }
