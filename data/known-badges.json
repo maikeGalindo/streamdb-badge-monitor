@@ -599,16 +599,16 @@
       "title": "Clixmas",
       "event_title": "Clixmas",
       "image": "https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"Clixmas\",\"description\":\"This badge was earned by watching Clix during Clixmas!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"2026-12-02 08:00\",\"end\":\"2026-12-13 23:29\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"Clixmas\",\"description\":\"This badge was earned by watching Clix during Clixmas!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"2026-12-02 08:00\",\"end\":\"2026-12-13 23:29\",\"status\":\"ended\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T17:34:57.985Z"
     },
     "santa-clix:1": {
       "title": "Santa Clix",
       "event_title": "Clixmas",
       "image": "https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"Santa Clix\",\"description\":\"This badge was earned by gifting 3 subs in Clix's channel during Clixmas.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"2026-12-02 08:00\",\"end\":\"2026-12-13 23:29\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"Santa Clix\",\"description\":\"This badge was earned by gifting 3 subs in Clix's channel during Clixmas.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3\",\"event_title\":\"Clixmas\",\"event_id\":\"6b0eff023605f4613a5810c7\",\"start\":\"2026-12-02 08:00\",\"end\":\"2026-12-13 23:29\",\"status\":\"ended\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-12-01T17:34:57.985Z"
     },
     "apex-sigil:1": {
@@ -783,8 +783,8 @@
       "title": "Merlies",
       "event_title": "The Merlies",
       "image": "https://static-cdn.jtvnw.net/badges/v1/73fdb5b6-59dc-41ff-8557-8f09144415b2/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Merlies\",\"description\":\"This badge was earned by watching a streamer in The Merlies category for 30min\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/73fdb5b6-59dc-41ff-8557-8f09144415b2/3\",\"event_title\":\"The Merlies\",\"event_id\":\"6b11a28c2ae74ed645a07eab\",\"start\":\"2026-12-14 01:00\",\"end\":\"2027-01-10 22:59\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Merlies\",\"description\":\"This badge was earned by watching a streamer in The Merlies category for 30min\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/73fdb5b6-59dc-41ff-8557-8f09144415b2/3\",\"event_title\":\"The Merlies\",\"event_id\":\"6b11a28c2ae74ed645a07eab\",\"start\":\"2026-12-14 01:00\",\"end\":\"2027-01-10 22:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-04T07:46:35.702Z"
     },
     "brysko:1": {
@@ -852,5 +852,5 @@
       "first_seen": "2026-12-08T01:35:17.628Z"
     }
   },
-  "updatedAt": "2026-12-13T17:52:19.580Z"
+  "updatedAt": "2026-12-14T07:30:47.865Z"
 }
