@@ -519,8 +519,8 @@
       "title": "Support a Streamer 2027",
       "event_title": "World of Tanks",
       "image": "https://static-cdn.jtvnw.net/badges/v1/c36a1cee-b233-4e3a-8850-de5c5b87fd6b/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Support a Streamer 2027\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/c36a1cee-b233-4e3a-8850-de5c5b87fd6b/3\",\"event_title\":\"World of Tanks\",\"event_id\":\"6b0e01d98d4ec5131c929231\",\"start\":\"2026-12-14 16:00\",\"end\":\"2026-12-21 15:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Support a Streamer 2027\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/c36a1cee-b233-4e3a-8850-de5c5b87fd6b/3\",\"event_title\":\"World of Tanks\",\"event_id\":\"6b0e01d98d4ec5131c929231\",\"start\":\"2026-12-14 16:00\",\"end\":\"2026-12-21 15:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T00:59:10.803Z"
     },
     "two-point-dino:1": {
@@ -850,7 +850,31 @@
       "status": "ended",
       "fingerprint": "{\"title\":\"The CUBE\",\"description\":\"This badge was earned by watching The Game Awards 2026!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3\",\"event_title\":\"The Game Awards\",\"event_id\":\"6b16f4f778136ddcf9fdf243\",\"start\":\"2026-12-11 00:30\",\"end\":\"2026-12-11 04:29\",\"status\":\"ended\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-08T01:35:17.628Z"
+    },
+    "epic-gifter-2026:1": {
+      "title": "Epic Gifter 2026",
+      "event_title": "Bonus Round Gifter Badges",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/de5627e4-3d89-4b46-99c0-3109374027be/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Epic Gifter 2026\",\"description\":\"This badge was earned by reaching Level 1 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/de5627e4-3d89-4b46-99c0-3109374027be/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18\",\"end\":\"2026-12-31\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-15T04:04:34.349Z"
+    },
+    "ultimate-gifter-2026:1": {
+      "title": "Ultimate Gifter 2026",
+      "event_title": "Bonus Round Gifter Badges",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/d56e765a-9c0c-47ef-a8aa-fc375fbc1da0/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Ultimate Gifter 2026\",\"description\":\"This badge was earned by reaching Level 9 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/d56e765a-9c0c-47ef-a8aa-fc375fbc1da0/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18\",\"end\":\"2026-12-31\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-15T04:04:34.349Z"
+    },
+    "ultra-gifter-2026:1": {
+      "title": "Ultra Gifter 2026",
+      "event_title": "Bonus Round Gifter Badges",
+      "image": "https://static-cdn.jtvnw.net/badges/v1/dab312e2-783a-4683-831b-59eb15cfe491/3",
+      "status": "upcoming",
+      "fingerprint": "{\"title\":\"Ultra Gifter 2026\",\"description\":\"This badge was earned by reaching Level 6 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/dab312e2-783a-4683-831b-59eb15cfe491/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18\",\"end\":\"2026-12-31\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "first_seen": "2026-12-15T04:04:34.349Z"
     }
   },
-  "updatedAt": "2026-12-14T07:30:47.865Z"
+  "updatedAt": "2026-12-15T04:04:46.371Z"
 }
