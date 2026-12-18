@@ -479,8 +479,8 @@
       "title": "RuneScape Quest Icon",
       "event_title": "Runescape",
       "image": "https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runescape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"2026-12-02 11:00\",\"end\":\"2026-12-17 23:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"RuneScape Quest Icon\",\"description\":\"This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3\",\"event_title\":\"Runescape\",\"event_id\":\"6b0d35f5096bac339093a3fe\",\"start\":\"2026-12-02 11:00\",\"end\":\"2026-12-17 23:59\",\"status\":\"ended\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-11-18T13:50:27.042Z"
     },
     "giving:1": {
@@ -887,10 +887,10 @@
       "title": "Marvel Rivals Frogjolnir",
       "event_title": "Marvel Rivals Frog",
       "image": "https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Marvel Rivals Frogjolnir\",\"description\":\"This badge was earned by watching a streamer 120 minutes in the Marvel Rivals category during the Doomsday event.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3\",\"event_title\":\"Marvel Rivals Frog\",\"event_id\":\"6b23a2d9ad5c65ce91abd496\",\"start\":\"2026-12-18\",\"end\":\"2026-12-31\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Marvel Rivals Frogjolnir\",\"description\":\"This badge was earned by watching a streamer 120 minutes in the Marvel Rivals category during the Doomsday event.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3\",\"event_title\":\"Marvel Rivals Frog\",\"event_id\":\"6b23a2d9ad5c65ce91abd496\",\"start\":\"2026-12-18\",\"end\":\"2026-12-31\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-17T12:58:58.911Z"
     }
   },
-  "updatedAt": "2026-12-17T23:06:37.979Z"
+  "updatedAt": "2026-12-18T02:22:12.859Z"
 }
