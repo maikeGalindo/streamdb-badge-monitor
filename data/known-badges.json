@@ -615,16 +615,16 @@
       "title": "Apex Sigil",
       "event_title": "Apex Legends",
       "image": "https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"Apex Sigil\",\"description\":\"This badge was earned by watching a streamer in the Apex Legends category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"Apex Sigil\",\"description\":\"This badge was earned by watching a streamer in the Apex Legends category for 30 minutes\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"ended\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T18:54:02.027Z"
     },
     "predator-icon:1": {
       "title": "Predator Icon",
       "event_title": "Apex Legends",
       "image": "https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"Predator Icon\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"Predator Icon\",\"description\":\"This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3\",\"event_title\":\"Apex Legends\",\"event_id\":\"6b0f110825caaf3cff7ade0d\",\"start\":\"2026-12-08 18:00\",\"end\":\"2026-12-18 17:59\",\"status\":\"ended\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":true}",
       "first_seen": "2026-12-01T18:54:02.027Z"
     },
     "purple-recap:1": {
@@ -855,24 +855,24 @@
       "title": "Epic Gifter 2026",
       "event_title": "Bonus Round Gifter Badges",
       "image": "https://static-cdn.jtvnw.net/badges/v1/de5627e4-3d89-4b46-99c0-3109374027be/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Epic Gifter 2026\",\"description\":\"This badge was earned by reaching Level 1 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/de5627e4-3d89-4b46-99c0-3109374027be/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Epic Gifter 2026\",\"description\":\"This badge was earned by reaching Level 1 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/de5627e4-3d89-4b46-99c0-3109374027be/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-12-15T04:04:34.349Z"
     },
     "ultimate-gifter-2026:1": {
       "title": "Ultimate Gifter 2026",
       "event_title": "Bonus Round Gifter Badges",
       "image": "https://static-cdn.jtvnw.net/badges/v1/d56e765a-9c0c-47ef-a8aa-fc375fbc1da0/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Ultimate Gifter 2026\",\"description\":\"This badge was earned by reaching Level 9 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/d56e765a-9c0c-47ef-a8aa-fc375fbc1da0/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Ultimate Gifter 2026\",\"description\":\"This badge was earned by reaching Level 9 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/d56e765a-9c0c-47ef-a8aa-fc375fbc1da0/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-12-15T04:04:34.349Z"
     },
     "ultra-gifter-2026:1": {
       "title": "Ultra Gifter 2026",
       "event_title": "Bonus Round Gifter Badges",
       "image": "https://static-cdn.jtvnw.net/badges/v1/dab312e2-783a-4683-831b-59eb15cfe491/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Ultra Gifter 2026\",\"description\":\"This badge was earned by reaching Level 6 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/dab312e2-783a-4683-831b-59eb15cfe491/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:59\",\"status\":\"upcoming\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Ultra Gifter 2026\",\"description\":\"This badge was earned by reaching Level 6 on a streamer’s Gifting Counter during Bonus Round 2026.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/dab312e2-783a-4683-831b-59eb15cfe491/3\",\"event_title\":\"Bonus Round Gifter Badges\",\"event_id\":\"6b2076fbe631f24c720e69d4\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:59\",\"status\":\"active\",\"cost\":\"paid\",\"scope\":\"global\",\"watch\":false,\"subscription\":false}",
       "first_seen": "2026-12-15T04:04:34.349Z"
     },
     "proto-man:1": {
@@ -887,10 +887,10 @@
       "title": "Marvel Rivals Frogjolnir",
       "event_title": "Marvel Rivals Frog",
       "image": "https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3",
-      "status": "upcoming",
-      "fingerprint": "{\"title\":\"Marvel Rivals Frogjolnir\",\"description\":\"This badge was earned by watching a streamer 120 minutes in the Marvel Rivals category during the Doomsday event.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3\",\"event_title\":\"Marvel Rivals Frog\",\"event_id\":\"6b23a2d9ad5c65ce91abd496\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:58\",\"status\":\"upcoming\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "active",
+      "fingerprint": "{\"title\":\"Marvel Rivals Frogjolnir\",\"description\":\"This badge was earned by watching a streamer 120 minutes in the Marvel Rivals category during the Doomsday event.\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3\",\"event_title\":\"Marvel Rivals Frog\",\"event_id\":\"6b23a2d9ad5c65ce91abd496\",\"start\":\"2026-12-18 18:00\",\"end\":\"2027-01-01 07:58\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-17T12:58:58.911Z"
     }
   },
-  "updatedAt": "2026-12-18T15:22:29.614Z"
+  "updatedAt": "2026-12-18T19:58:44.163Z"
 }
