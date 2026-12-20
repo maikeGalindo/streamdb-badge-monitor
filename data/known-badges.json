@@ -559,8 +559,8 @@
       "title": "Dragonwilds Prayer Icon",
       "event_title": "RuneScape: Dragonwilds",
       "image": "https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"Dragonwilds Prayer Icon\",\"description\":\"This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3\",\"event_title\":\"RuneScape: Dragonwilds\",\"event_id\":\"6b0eb0e73605f4613a483d06\",\"start\":\"2026-12-08 12:00\",\"end\":\"2026-12-19 23:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"Dragonwilds Prayer Icon\",\"description\":\"This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. \",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3\",\"event_title\":\"RuneScape: Dragonwilds\",\"event_id\":\"6b0eb0e73605f4613a483d06\",\"start\":\"2026-12-08 12:00\",\"end\":\"2026-12-19 23:59\",\"status\":\"ended\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T11:36:52.101Z"
     },
     "rustmas-2026:1": {
@@ -892,5 +892,5 @@
       "first_seen": "2026-12-17T12:58:58.911Z"
     }
   },
-  "updatedAt": "2026-12-19T21:56:34.530Z"
+  "updatedAt": "2026-12-20T00:40:18.523Z"
 }
