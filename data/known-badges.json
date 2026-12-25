@@ -591,8 +591,8 @@
       "title": "Extraction_in",
       "event_title": "Escape From Tarkov",
       "image": "https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3",
-      "status": "active",
-      "fingerprint": "{\"title\":\"Extraction_in\",\"description\":\"Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \\\"Extraction_in\\\" chat badge!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3\",\"event_title\":\"Escape From Tarkov\",\"event_id\":\"6b0ee70e3605f4613a525abc\",\"start\":\"2026-12-11 15:00\",\"end\":\"2026-12-25 14:59\",\"status\":\"active\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
+      "status": "ended",
+      "fingerprint": "{\"title\":\"Extraction_in\",\"description\":\"Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \\\"Extraction_in\\\" chat badge!\",\"image\":\"https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3\",\"event_title\":\"Escape From Tarkov\",\"event_id\":\"6b0ee70e3605f4613a525abc\",\"start\":\"2026-12-11 15:00\",\"end\":\"2026-12-25 14:59\",\"status\":\"ended\",\"cost\":\"free\",\"scope\":\"global\",\"watch\":true,\"subscription\":false}",
       "first_seen": "2026-12-01T15:38:58.143Z"
     },
     "clixmas:1": {
@@ -892,5 +892,5 @@
       "first_seen": "2026-12-17T12:58:58.911Z"
     }
   },
-  "updatedAt": "2026-12-25T07:41:17.856Z"
+  "updatedAt": "2026-12-25T15:14:02.272Z"
 }
